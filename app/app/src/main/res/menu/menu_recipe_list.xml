@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- menu_recipe_list.xml — Menu da barra de título da lista de receitas -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Botão nova receita — aparece somente para admin via código -->
+    <item
+        android:id="@+id/action_new_recipe"
+        android:title="Nova Receita"
+        app:showAsAction="ifRoom"/>
+
+    <!-- Botão favoritos -->
+    <item
+        android:id="@+id/action_favorites"
+        android:title="Favoritos"
+        app:showAsAction="ifRoom"/>
+
+    <!-- Botão logout -->
+    <item
+        android:id="@+id/action_logout"
+        android:title="Sair"
+        app:showAsAction="never"/>
+
+</menu>

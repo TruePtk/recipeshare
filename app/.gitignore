@@ -1,0 +1,23 @@
+# Arquivos gerados pelo build
+.gradle/
+build/
+app/build/
+
+# Arquivos locais (contêm caminhos específicos do seu computador)
+local.properties
+*.properties
+
+# Arquivos de configuração da IDE
+.idea/
+*.iml
+
+# Keystore (nunca versionar chaves de assinatura)
+*.jks
+*.keystore
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos de log
+*.log
